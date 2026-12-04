@@ -4,6 +4,11 @@
 .env.*.local
 user_tokens.json
 
+# Runtime files
+celerybeat-schedule.db
+notified_meetings.json
+research_contexts.json
+
 # Python
 __pycache__/
 *.py[cod]
